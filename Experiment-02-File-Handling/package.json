@@ -1,0 +1,13 @@
+{
+  "name": "experiment-02-file-handling",
+  "version": "1.0.0",
+  "description": "File and directory CRUD operations using the Node.js fs module.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
