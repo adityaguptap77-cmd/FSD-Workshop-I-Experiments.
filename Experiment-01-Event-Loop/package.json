@@ -1,0 +1,17 @@
+{
+  "name": "experiment-1-nodejs-events-event-loop",
+  "version": "1.0.0",
+  "description": "Custom EventEmitter, DOM-like event handling using the Node.js events module, and Event Loop visualization.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "emitter": "node customEmitter.js",
+    "emitter:interactive": "node customEmitter.js --interactive",
+    "dom": "node domSimulation.js",
+    "event-loop": "node eventLoopVisualizer.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
