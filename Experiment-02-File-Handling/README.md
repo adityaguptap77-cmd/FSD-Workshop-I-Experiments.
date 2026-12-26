@@ -7,7 +7,6 @@ Perform file and directory CRUD (Create, Read, Update, Delete) operations using 
 ```powershell
 cd Experiment-02-File-Handling
 npm start
-# or: node index.js
 ```
 
 ## Operations Covered
