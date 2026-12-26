@@ -1,0 +1,14 @@
+{
+  "name": "experiment-05-crud-routes",
+  "version": "1.0.0",
+  "description": "Node.js HTTP server handling GET, POST, PUT, and DELETE routes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
