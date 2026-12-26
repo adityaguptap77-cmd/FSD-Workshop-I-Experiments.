@@ -1,0 +1,17 @@
+{
+  "name": "experiment-08-mongosh-crud",
+  "version": "1.0.0",
+  "description": "CRUD operations on studentDB.students: insert 5, find age > 20, update with $set, delete one.",
+  "main": "runCrud.js",
+  "scripts": {
+    "start": "node runCrud.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
