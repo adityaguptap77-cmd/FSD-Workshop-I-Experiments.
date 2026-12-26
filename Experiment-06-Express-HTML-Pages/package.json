@@ -1,0 +1,17 @@
+{
+  "name": "experiment-06-express-html-pages",
+  "version": "1.0.0",
+  "description": "Express.js server serving separate HTML files for /, /about, and /contact using the fs module.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
